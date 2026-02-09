@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output files
+*_output.json
+*_enriched.json
+*_clean.json
+nursing_homes_*.json
+test_single_enriched.json
+test_scanner_output.json
+
+# Logs
+*.log
+scan_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*_backup.*
